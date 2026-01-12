@@ -1,0 +1,27 @@
+ENERGY CONSUMPTION PREDICTION MODEL
+==================================================
+Training Date: 2025-12-30 00:08:45
+
+Dataset Information:
+  Total Samples: 1,000
+  Features Used: 6
+  Target Column: Peak_Usage_Hours
+
+Feature Categories:
+  Numerical: 4
+  Categorical: 2
+
+Model Performance:
+  R² Score: -0.1146
+  MAE: 2.04
+  RMSE: 2.44
+  Training Samples: 800
+  Test Samples: 200
+
+Features:
+  - Building_Type
+  - Floor_Area
+  - Insulation_Type
+  - Appliance_Count
+  - Average_Temperature
+  - HVAC_Efficiency
